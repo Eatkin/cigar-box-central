@@ -2,6 +2,8 @@
 
 A work-in-progress site collecting tricks, technique, and resources for cigar box juggling. It's a static site: Python + Jinja2 templates and YAML data files get built into plain HTML in `docs/`.
 
+[Visit the site here on Github Pages!](https://eatkin.github.io/cigar-box-central/)
+
 ## Quickstart
 
 This project uses [uv](https://docs.astral.sh/uv/) as its environment manager. If you have it installed:
