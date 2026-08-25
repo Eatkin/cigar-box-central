@@ -1,0 +1,23 @@
+{% extends "base.html" %} {% block title %}Patterns — Cigar Box Central{% endblock %}
+{% block content %}
+<header class="page-hero">
+  <h1>Patterns</h1>
+</header>
+
+<ul id="pattern-list" class="pattern-list">
+  {% for pattern in patterns %}
+  <li class="pattern-card">
+    <h2><a href="{{ pattern.slug }}/">{{ pattern.title }}</a></h2>
+    <p class="difficulty difficulty-{{ pattern.difficulty }}">{{ pattern.difficulty }}</p>
+    <p>{{ pattern.description }}</p>
+    {% if pattern.tags %}
+    <ul class="tag-list">
+      {% for tag in pattern.tags %}
+      <li class="tag">{{ tag }}</li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </li>
+  {% endfor %}
+</ul>
+{% endblock %}

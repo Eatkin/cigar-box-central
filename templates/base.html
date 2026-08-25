@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Cigar Box Central{% endblock %}</title>
+  <link rel="stylesheet" href="{{ base_url }}static/css/style.css">
+  {% block extra_head %}{% endblock %}
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="{{ base_url }}index.html">Cigar Box Central</a>
+    <nav class="site-nav">
+      <a href="{{ base_url }}index.html">Home</a>
+      <a href="{{ base_url }}patterns/">Patterns</a>
+    </nav>
+  </header>
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+  <footer class="site-footer">
+    <p>A work-in-progress library of cigar box juggling tricks.</p>
+    <p class="site-credits">
+      Video playback powered by
+      <a href="https://github.com/videojs/video.js" target="_blank" rel="noopener noreferrer">video.js</a>.
+      <a href="{{ repo_url }}" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
+    </p>
+  </footer>
+  {% block extra_scripts %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,281 @@
+:root {
+  color-scheme: light dark;
+  --bg: #0f172a;
+  --panel: #1e293b;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.site-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1.75rem 1.5rem 1.5rem;
+}
+
+.site-title {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.6rem;
+  letter-spacing: 0.01em;
+  transition: color 0.2s ease;
+}
+
+.site-title:hover {
+  color: var(--accent);
+}
+
+.site-nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.site-nav a {
+  position: relative;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+  padding-bottom: 0.3rem;
+  transition: color 0.2s ease;
+}
+
+.site-nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 100%;
+  bottom: 0;
+  height: 2px;
+  border-radius: 999px;
+  background: var(--accent);
+  transition: right 0.25s ease;
+}
+
+.site-nav a:hover {
+  color: var(--text);
+}
+
+.site-nav a:hover::after {
+  right: 0;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.page-hero h1 {
+  margin-bottom: 0.5rem;
+}
+
+.content-section p,
+.content-subsection p {
+  color: var(--muted);
+}
+
+.content-section + .content-section {
+  margin-top: 2rem;
+}
+
+.content-subsection {
+  margin-top: 1.5rem;
+}
+
+.breadcrumb {
+  margin: 0 0 0.5rem;
+}
+
+.breadcrumb a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.breadcrumb a:hover {
+  color: var(--text);
+}
+
+.pattern-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.pattern-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.pattern-card {
+  padding: 1rem 1.25rem;
+  border-radius: 0.5rem;
+  background: var(--panel);
+}
+
+.pattern-card h2 {
+  margin: 0 0 0.35rem;
+}
+
+.pattern-card h2 a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.pattern-card h2 a:hover {
+  color: var(--accent);
+}
+
+.pattern-card p {
+  color: var(--muted);
+}
+
+.difficulty {
+  display: inline-block;
+  text-transform: capitalize;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background: #334155;
+  color: var(--text);
+}
+
+.difficulty-beginner {
+  background: #14532d;
+  color: #bbf7d0;
+}
+
+.difficulty-intermediate {
+  background: #713f12;
+  color: #fde68a;
+}
+
+.difficulty-advanced {
+  background: #7f1d1d;
+  color: #fecaca;
+}
+
+.tag-list {
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.tag {
+  display: inline-block;
+  font-size: 0.8rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background: #334155;
+  color: var(--muted);
+}
+
+.video-wrapper {
+  margin: 0.75rem 0 0;
+  max-width: 480px;
+}
+
+.feature-video {
+  margin: 1.5rem auto 0;
+  max-width: 420px;
+  text-align: center;
+}
+
+.video-wrapper figcaption,
+.feature-video figcaption {
+  margin-top: 0.4rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.video-wrapper video,
+.feature-video video {
+  display: block;
+  max-width: 100%;
+  border-radius: 0.5rem;
+}
+
+.video-wrapper .video-js,
+.feature-video .video-js {
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.vjs-previous-frame-button .vjs-icon-placeholder,
+.vjs-next-frame-button .vjs-icon-placeholder {
+  font-family: sans-serif;
+  font-size: 1em;
+}
+
+.vjs-previous-frame-button .vjs-icon-placeholder:before {
+  content: "|◀";
+}
+
+.vjs-next-frame-button .vjs-icon-placeholder:before {
+  content: "▶|";
+}
+
+.variant-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.variant-card {
+  padding: 1rem 1.25rem;
+  border-radius: 0.5rem;
+  background: var(--panel);
+}
+
+.variant-card h3 {
+  margin: 0 0 0.35rem;
+}
+
+.variant-card p {
+  color: var(--muted);
+}
+
+.site-footer {
+  text-align: center;
+  color: var(--muted);
+  padding: 2rem 1rem;
+  font-size: 0.9rem;
+}
+
+.site-credits {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+}
+
+.site-credits a {
+  color: var(--muted);
+}
+
+.site-credits a:hover {
+  color: var(--text);
+}

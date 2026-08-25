@@ -1,0 +1,61 @@
+{% extends "base.html" %} {% block title %}{{ pattern.title }} — Cigar Box Central{% endblock %}
+
+{% block extra_head %}
+<link rel="stylesheet" href="{{ base_url }}static/vendor/videojs/video-js.min.css">
+{% endblock %}
+
+{% block content %}
+<header class="page-hero">
+  <p class="breadcrumb"><a href="../">Patterns</a></p>
+  <h1>{{ pattern.title }}</h1>
+  <p class="pattern-meta">
+    <span class="difficulty difficulty-{{ pattern.difficulty }}">{{ pattern.difficulty }}</span>
+    {% for tag in pattern.tags %}
+    <span class="tag">{{ tag }}</span>
+    {% endfor %}
+  </p>
+</header>
+
+<section id="description" class="content-section">
+  <p>{{ pattern.description }}</p>
+  {% if pattern.video %}
+  <figure class="video-wrapper">
+    <video class="video-js frame-viewer" controls preload="metadata">
+      <source src="{{ pattern.video }}" type="video/mp4">
+    </video>
+    {% if pattern.caption %}
+    <figcaption>{{ pattern.caption }}</figcaption>
+    {% endif %}
+  </figure>
+  {% endif %}
+</section>
+
+{% if pattern.variants %}
+<section id="variants" class="content-section">
+  <h2>Variants</h2>
+  <ul class="variant-list">
+    {% for variant in pattern.variants %}
+    <li class="variant-card">
+      <h3>{{ variant.name }}</h3>
+      <p>{{ variant.description }}</p>
+      {% if variant.video %}
+      <figure class="video-wrapper">
+        <video class="video-js frame-viewer" controls preload="metadata">
+          <source src="{{ variant.video }}" type="video/mp4">
+        </video>
+        {% if variant.caption %}
+        <figcaption>{{ variant.caption }}</figcaption>
+        {% endif %}
+      </figure>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+{% endblock %}
+
+{% block extra_scripts %}
+<script src="{{ base_url }}static/vendor/videojs/video.min.js"></script>
+<script src="{{ base_url }}static/js/frame-viewer.js"></script>
+{% endblock %}

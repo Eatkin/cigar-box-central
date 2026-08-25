@@ -1,0 +1,47 @@
+# Pattern fields:
+#   slug         (required) URL-safe id, must match this filename without .yaml
+#   title        (required)
+#   description  (required)
+#   difficulty   (required) beginner | intermediate | advanced
+#   tags         (required, may be empty list)
+#   video        (optional) filename of a demo video in data/videos/<slug>/
+#   caption      (optional) short caption shown under the video
+#   variants     (optional) list of { name, description, video (optional), caption (optional) }
+
+slug: end-box-turns
+title: End Box Turns
+description: >
+  Take one of the outer boxes, pull it away from the centre box, rotate it,
+  and pinch the centre box again. How far you rotate, and how many boxes
+  you turn at once, is what separates the variants below.
+difficulty: beginner
+tags:
+  - turns
+  - fundamentals
+video: demo.mp4
+caption: "End box turns, variations and dropping them all on the floor."
+variants:
+  - name: Quarter Turn
+    description: >
+      Pull an outer box away, rotate it 90 degrees, and pinch the centre
+      box again.
+    video: quarter-turn.mp4
+    caption: Quarter turns, consecutively and both hands.
+  - name: Half Turn
+    description: >
+      Pull an outer box away, rotate it 180 degrees, and pinch the centre
+      box again.
+    video: half-turn.mp4
+    caption: Half turns with either hand.
+  - name: Double Half Turn and Regrip
+    description: >
+      Rotate both outer boxes 180 degrees at once, then toss all three boxes
+      , releasing both hands. Catch again with hands back on top.
+    video: half-turn-regrip.mp4
+    caption: Half turn with both hands followed by regrip on top
+  - name: Alternating Half Turns
+    description: >
+      Synchronous half turns with both hands where one hand is underneath
+      and the other is above the box.
+    video: alternating-half-turns.mp4
+
