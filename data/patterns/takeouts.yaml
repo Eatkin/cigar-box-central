@@ -1,0 +1,20 @@
+# Pattern fields:
+#   slug         (required) URL-safe id, must match this filename without .yaml
+#   title        (required)
+#   description  (required)
+#   difficulty   (required) beginner | intermediate | advanced
+#   tags         (required, may be empty list)
+#   video        (optional) filename of a demo video in data/videos/<slug>/
+#   caption      (optional) short caption shown under the video
+#   variants     (optional) list of { name, description, video (optional), caption (optional) }
+
+slug: takeouts
+title: Takeouts
+description: >
+  Pull a box from the middle and move it to the end. A very satisfying and relatively easy trick to perform.
+difficulty: beginner
+tags:
+  - site-swap
+  - fundamentals
+video: takeouts.mp4
+caption: "Consecutive takeouts"

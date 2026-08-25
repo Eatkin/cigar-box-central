@@ -1,0 +1,34 @@
+# Pattern fields:
+#   slug         (required) URL-safe id, must match this filename without .yaml
+#   title        (required)
+#   description  (required)
+#   difficulty   (required) beginner | intermediate | advanced
+#   tags         (required, may be empty list)
+#   video        (optional) filename of a demo video in data/videos/<slug>/
+#   caption      (optional) short caption shown under the video
+#   variants     (optional) list of { name, description, video (optional), caption (optional) }
+
+slug: centre-box-spins
+title: Centre Box Spins
+description: >
+  Rotate the central box in any plane of rotation! Although it is beyond my ability, you should be able to spin the boxes 360 degrees instead of just 180.
+difficulty: beginner
+tags:
+  - spins
+  - fundamentals
+video: demo.mp4
+caption: "Consecutive spins"
+
+variants:
+  - name: Roll Spin
+    description: >
+      Use the outer two boxes to spin the center box in the 'roll' axis
+    video: spin-roll.mp4
+  - name: Yaw Spin / Helicopters
+    description: >
+      Use the outer two boxes to spin the center box in the 'yaw' axis. Requires very little force.
+    video: spin-yaw.mp4
+  - name: Pitch Spin
+    description: >
+      Use the outer two boxes to spin the center box in the 'pitch' axis. This is notably harder to do when pitching the boxes towards yourself.
+    video: spin-pitch.mp4

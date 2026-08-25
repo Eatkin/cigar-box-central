@@ -1,0 +1,20 @@
+# Pattern fields:
+#   slug         (required) URL-safe id, must match this filename without .yaml
+#   title        (required)
+#   description  (required)
+#   difficulty   (required) beginner | intermediate | advanced
+#   tags         (required, may be empty list)
+#   video        (optional) filename of a demo video in data/videos/<slug>/
+#   caption      (optional) short caption shown under the video
+#   variants     (optional) list of { name, description, video (optional), caption (optional) }
+
+slug: stack-unstack
+title: Stack / Unstack
+description: >
+  Transition boxes from horizontal to vertical. Toss the centre box so it rotates to the vertical position and then clamp in a vertical position.
+  Perform a half turn with whichever box lands on top (unless you want to add some contortion).
+difficulty: beginner
+tags:
+  - spins
+video: demo.mp4
+caption: "Stacking and unstacking boxes"

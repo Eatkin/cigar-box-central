@@ -1,0 +1,26 @@
+# Pattern fields:
+#   slug         (required) URL-safe id, must match this filename without .yaml
+#   title        (required)
+#   description  (required)
+#   difficulty   (required) beginner | intermediate | advanced
+#   tags         (required, may be empty list)
+#   video        (optional) filename of a demo video in data/videos/<slug>/
+#   caption      (optional) short caption shown under the video
+#   variants     (optional) list of { name, description, video (optional), caption (optional) }
+
+slug: toss-into-balance
+title: Toss Into Balance
+description: >
+  Throwing boxes and catching them in balanced positions and variations (WIP).
+difficulty: intermediate
+tags:
+  - balance
+  - spins
+video: demo.mp4
+caption: "Tossing the centre box to balance on a side box"
+variants:
+  - name: Centre Box Spin to Balance
+    description: >
+      Spin the centre box 90 degrees so it ends vertically and land it on top of one of the outer boxes.
+      Optional: Toss the other end box on top.
+    video: demo.mp4
