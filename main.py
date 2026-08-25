@@ -10,8 +10,7 @@ OUT_DIR = ROOT / "docs"
 PATTERNS_DIR = ROOT / "data" / "patterns"
 VIDEOS_DIR = ROOT / "data" / "videos"
 
-# TODO: replace once the repo has been created and made public.
-REPO_URL = "#"
+REPO_URL = "https://github.com/Eatkin/cigar-box-central"
 
 
 def copy_static() -> None:
