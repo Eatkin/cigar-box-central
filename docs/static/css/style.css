@@ -260,6 +260,43 @@ main {
   color: var(--muted);
 }
 
+.performance-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.performance-card {
+  padding: 1rem 1.25rem;
+  border-radius: 0.5rem;
+  background: var(--panel);
+}
+
+.performance-card h2 {
+  margin: 0.75rem 0 0.35rem;
+}
+
+.performance-card p {
+  color: var(--muted);
+}
+
+.youtube-embed {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.youtube-embed iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
 .site-footer {
   text-align: center;
   color: var(--muted);

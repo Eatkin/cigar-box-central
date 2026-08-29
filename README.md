@@ -40,6 +40,7 @@ Re-run `uv run main.py` from the project root any time you change a template or 
 - `templates/` — Jinja2 templates (page structure/markup)
 - `data/patterns/*.yaml` — one file per trick; this is the actual content
 - `data/videos/<slug>/` — video clips referenced from the pattern YAML
+- `data/performances/*.yaml` — one file per performance, embedded from YouTube
 - `static/` — CSS, JS, and vendored assets (video.js)
 - `scripts/extract-snippet.sh` — cuts and crops a clip from a source video
 - `docs/` — the generated site (don't hand-edit — it's overwritten on

@@ -9,6 +9,7 @@ ROOT = Path(__file__).parent
 OUT_DIR = ROOT / "docs"
 PATTERNS_DIR = ROOT / "data" / "patterns"
 VIDEOS_DIR = ROOT / "data" / "videos"
+PERFORMANCES_DIR = ROOT / "data" / "performances"
 
 REPO_URL = "https://github.com/Eatkin/cigar-box-central"
 
@@ -42,6 +43,13 @@ def load_patterns() -> list[dict]:
     return sorted(patterns, key=lambda pattern: pattern["title"])
 
 
+def load_performances() -> list[dict]:
+    performances = [
+        yaml.safe_load(path.read_text()) for path in sorted(PERFORMANCES_DIR.glob("*.yaml"))
+    ]
+    return sorted(performances, key=lambda performance: performance["title"])
+
+
 def main() -> None:
     OUT_DIR.mkdir(exist_ok=True)
     copy_static()
@@ -68,6 +76,15 @@ def main() -> None:
         (pattern_dir / "index.html").write_text(
             pattern_template.render(base_url="../../", pattern=pattern)
         )
+
+    performances = load_performances()
+    performances_dir = OUT_DIR / "performances"
+    performances_dir.mkdir(exist_ok=True)
+    (performances_dir / "index.html").write_text(
+        env.get_template("performances.html").render(
+            base_url="../", performances=performances
+        )
+    )
 
     (OUT_DIR / ".nojekyll").touch()
 

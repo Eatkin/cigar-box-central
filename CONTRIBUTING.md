@@ -41,4 +41,6 @@ variants:                  # optional
 
 If you're adding a video clip alongside a trick, drop it in `data/videos/<slug>/` and reference the filename from the YAML. `scripts/extract-snippet.sh` can cut a clip from a longer source video and crop it to frame the action — see the comment at the top of that script for usage. This is intended to crop videos into a nice format for playback on the website.
 
+Performances (the curated list of other people's videos worth watching) work the same way — one YAML file per video in `data/performances/`, schema documented in `data/performances/README.md`.
+
 Open a pull request with your changes, or just open an issue with what you'd like to add.

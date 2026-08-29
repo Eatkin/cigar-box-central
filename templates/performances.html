@@ -1,0 +1,31 @@
+{% extends "base.html" %} {% block title %}Performances — Cigar Box Central{% endblock %}
+{% block content %}
+<header class="page-hero">
+  <h1>Performances</h1>
+  <p>A curated collection of cigar box performances worth watching.</p>
+</header>
+
+{% if performances %}
+<ul id="performance-list" class="performance-list">
+  {% for performance in performances %}
+  <li class="performance-card">
+    <div class="youtube-embed">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/{{ performance.youtube_id }}"
+        title="{{ performance.title }}"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+      </iframe>
+    </div>
+    <h2>{{ performance.title }}</h2>
+    {% if performance.description %}
+    <p>{{ performance.description }}</p>
+    {% endif %}
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p>No performances added yet — check back soon.</p>
+{% endif %}
+{% endblock %}
