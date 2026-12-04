@@ -1,0 +1,21 @@
+# Pattern fields:
+#   slug         (required) URL-safe id, must match this filename without .yaml
+#   title        (required)
+#   description  (required)
+#   difficulty   (required) beginner | intermediate | advanced
+#   tags         (required, may be empty list)
+#   video        (optional) filename of a demo video in data/videos/<slug>/
+#   caption      (optional) short caption shown under the video
+#   variants     (optional) list of { name, description, video (optional), caption (optional) }
+
+slug: conveyor-belt
+title: Conveyor Belt
+description: >
+  Take one of the outer boxes and move it across to the other side, crossing
+  your arms. Repeat with the box that takes its place on the outside, then
+  adjust the grip of your other hand to pinch the new centre box.
+difficulty: intermediate
+tags:
+  - site-swap
+video: demo.mp4
+caption: "Two consecutive moves and the regrip"

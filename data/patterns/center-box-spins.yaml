@@ -32,3 +32,8 @@ variants:
     description: >
       Use the outer two boxes to spin the center box in the 'pitch' axis. This is notably harder to do when pitching the boxes towards yourself.
     video: spin-pitch.mp4
+  - name: Spins with End Box Turns
+    description: >
+      Mix centre box spins with end box turns.
+    video: spins-with-turns.mp4
+    caption: Spins and turns in combination

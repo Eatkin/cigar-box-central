@@ -18,3 +18,16 @@ tags:
   - fundamentals
 video: takeouts.mp4
 caption: "Consecutive takeouts"
+variants:
+  - name: Takeunder
+    description: >
+      A takeout where the box being moved travels underneath on its way to the
+      end.
+    video: takeunder.mp4
+    caption: Two takeunders
+  - name: Takearound
+    description: >
+      A takeout where the box being moved travels around the other box on its
+      way to the end. The only difference from a takeunder is the path.
+    video: takearound.mp4
+    caption: A single takearound

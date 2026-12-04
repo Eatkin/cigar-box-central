@@ -1,0 +1,21 @@
+# Pattern fields:
+#   slug         (required) URL-safe id, must match this filename without .yaml
+#   title        (required)
+#   description  (required)
+#   difficulty   (required) beginner | intermediate | advanced
+#   tags         (required, may be empty list)
+#   video        (optional) filename of a demo video in data/videos/<slug>/
+#   caption      (optional) short caption shown under the video
+#   variants     (optional) list of { name, description, video (optional), caption (optional) }
+
+slug: tumble
+title: Tumble
+description: >
+  Toss all three boxes so that they tumble over each other. Grab the lower two
+  and pinch the highest one between them.
+difficulty: intermediate
+tags:
+  - throws
+  - site-swap
+video: demo.mp4
+caption: "Tossing all three and catching in a new order"
