@@ -2,6 +2,7 @@
 #
 # Extract a short, web-ready clip from a source video for use on the site,
 # cropped to a centred window so we can frame the 'action'.
+# Source metadata (phones embed GPS location) is stripped from the output.
 #
 # Usage: extract-snippet.sh [-w width] [-H height] [-x x-offset] [-y y-offset] [-z zoom] <start> <end> <input> <output>
 #   start/end:  ffmpeg time positions, e.g. 00:01:23 or 83
@@ -65,5 +66,6 @@ ffmpeg -y -ss "$start" -to "$end" -i "$input" \
   -c:v libx264 -crf 20 -preset slow \
   -vf "$vf" \
   -an \
+  -map_metadata -1 \
   -movflags +faststart \
   "$output"
