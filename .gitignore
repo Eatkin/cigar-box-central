@@ -11,3 +11,9 @@ wheels/
 
 # Ignore extraneous videos that will be duplicated
 data/videos/*
+
+# Raw source recordings (large, and carry location metadata)
+/*.mp4
+
+# Personal notes
+.scratch.md

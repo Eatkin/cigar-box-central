@@ -15,6 +15,8 @@ All of this counts as a contribution:
 - **Corrections** - since there's no definitive terminology, I make a lot of names up as I go. If you know the "real" name for something, or I've got a technique description wrong, please say so.
 - **Missing tricks and variants** - even just "this exists, here's roughly what it looks like" is a useful starting point, even if you can't write the full description yourself.
 
+If you're looking for somewhere to start, [TODO.md](TODO.md) is the working list of tricks still to be recorded.
+
 ## You don't need to know how to code
 
 If you've got something useful - a link, a correction, a trick idea, a video - open an issue and describe it. You don't need to touch anything if you don't want to. I'll handle turning it into an actual page on the site.
@@ -39,8 +41,12 @@ variants:                  # optional
     caption:               # optional
 ```
 
-If you're adding a video clip alongside a trick, drop it in `data/videos/<slug>/` and reference the filename from the YAML. `scripts/extract-snippet.sh` can cut a clip from a longer source video and crop it to frame the action — see the comment at the top of that script for usage. This is intended to crop videos into a nice format for playback on the website.
+If you're adding a video clip alongside a trick, drop it in `data/videos/<slug>/`, reference the filename from the YAML, and run the build. `data/videos/` is gitignored, so the copy to commit is the one the build puts in `docs/patterns/<slug>/`. `scripts/extract-snippet.sh` can cut a clip from a longer source video and crop it to frame the action — see the comment at the top of that script for usage. This is intended to crop videos into a nice format for playback on the website.
 
 Performances (the curated list of other people's videos worth watching) work the same way — one YAML file per video in `data/performances/`, schema documented in `data/performances/README.md`.
 
 Open a pull request with your changes, or just open an issue with what you'd like to add.
+
+## Using an LLM
+
+Using an AI assistant to help with a contribution is fine (I use Claude on this site myself). The guidelines are in [AGENTS.md](AGENTS.md) - please read them and point your assistant at them.
