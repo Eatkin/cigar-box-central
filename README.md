@@ -50,4 +50,4 @@ Re-run `uv run main.py` from the project root any time you change a template or 
 
 Cigar box juggling is relatively obscure, so I don't know everything and I cannot document everything.
 
-If you have something to add, contributions are very welcome and encouraged, code or information - see [CONTRIBUTING.md](CONTRIBUTING.md).
+If you have something to add, contributions are very welcome and encouraged, code or information - see [CONTRIBUTING.md](CONTRIBUTING.md). [TODO.md](TODO.md) lists the tricks still to be recorded, and [AGENTS.md](AGENTS.md) has guidelines if you're contributing with an LLM.

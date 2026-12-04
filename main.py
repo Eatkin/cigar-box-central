@@ -31,6 +31,10 @@ def copy_pattern_videos(pattern: dict, dest_dir: Path) -> None:
     for filename in filenames:
         src = video_dir / filename
         dest = dest_dir / filename
+        # data/videos/ is gitignored, so on a fresh clone only the committed
+        # copy under docs/ exists. Keep it rather than failing the build.
+        if not src.exists() and dest.exists():
+            continue
         if dest.exists() and filecmp.cmp(src, dest, shallow=False):
             continue
         shutil.copyfile(src, dest)
