@@ -1,0 +1,21 @@
+# Pattern fields:
+#   slug         (required) URL-safe id, must match this filename without .yaml
+#   title        (required)
+#   description  (required)
+#   difficulty   (required) beginner | intermediate | advanced
+#   tags         (required, may be empty list)
+#   video        (optional) filename of a demo video in data/videos/<slug>/
+#   caption      (optional) short caption shown under the video
+#   variants     (optional) list of { name, description, video (optional), caption (optional) }
+
+slug: rotisserie
+title: Rotisserie
+description: >
+  Stack the boxes vertically, then turn the whole stack through 180 degrees so
+  the bottom box ends up on top. Swap the two end boxes back over and repeat.
+difficulty: intermediate
+tags:
+  - turns
+  - site-swap
+video: demo.mp4
+caption: "Two rounds, then back to horizontal"
